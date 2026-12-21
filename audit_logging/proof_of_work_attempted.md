@@ -55,7 +55,7 @@ Structured operational audit logs still earn their place at low-to-moderate volu
 
 ## The Non-Atomic Dual-Write Problem
 
-Changing real system state (e.g., a database `COMMIT`, a payment API call, a queue publish) and emitting telemetry are two separate operations with no shared transaction. Switching from logs to distributed tracing does **not** solve this—and can sometimes widen the failure window because OpenTelemetry SDKs typically buffer and batch-export spans asynchronously (e.g., via `BatchSpanProcessor`).
+Changing real system state (e.g., a database `COMMIT`, a payment API call, a queue publish) and emitting telemetry are two separate operations with no shared transaction. Switching from logs to distributed tracing does **not** solve this—and can sometimes widen the failure window because OpenTelemetry SDKs typically buffer and batch-export spans asynchronously (e.g., via [`BatchSpanProcessor`](https://opentelemetry.io/docs/specs/otel/trace/sdk/#batching-processor)).
 
 ### Failure Modes
 
@@ -71,7 +71,7 @@ Tracing cannot make telemetry atomic with state, but it makes discrepancies easi
 
 Solving non-atomic dual writes requires changing **where the audit record lives**, not switching telemetry signals:
 
-- **Transactional Outbox / Audit Table:** Write the audit record inside the **same ACID database transaction** as the business state change—both commit or both roll back. A separate relay or CDC process can then ship the record downstream.
+- **[Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) / Audit Table:** Write the audit record inside the **same ACID database transaction** as the business state change—both commit or both roll back. A separate relay or CDC process can then ship the record downstream.
 - **Event Sourcing / Append-only Ledger:** Make the immutable audit/event log the source of truth itself and derive state from it, removing the dual write altogether.
 
 > Telemetry (logs, traces, metrics) is observational and best-effort. When guaranteed consistency with real state is required, the audit record must participate in the state transaction itself.
