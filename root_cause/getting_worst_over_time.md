@@ -8,3 +8,7 @@
       - Software applications becomes saturated
         - User experience gets worst
           - Users stop using products
+
+## See Also
+
+- [Cause vs. Symptom and Alerting Options](./cause_vs_symptom_and_alerting.md)
