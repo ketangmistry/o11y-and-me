@@ -75,3 +75,7 @@ Solving non-atomic dual writes requires changing **where the audit record lives*
 - **Event Sourcing / Append-only Ledger:** Make the immutable audit/event log the source of truth itself and derive state from it, removing the dual write altogether.
 
 > Telemetry (logs, traces, metrics) is observational and best-effort. When guaranteed consistency with real state is required, the audit record must participate in the state transaction itself.
+
+## See Also
+
+- [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
