@@ -7,3 +7,8 @@ Strings of data. If you structure this data in a format such as JSON then comput
 ## Event
 
 An occurrence which resulted in the change of behavior of IT. The most important attribute of an event is its timestamp i.e. _something_ happened at this time. Secondary is the descripition of what happened. From an OpenTelemetry perspective, an event **must** also have context e.g. trace ID - otherwise its just a log entry.
+
+## See Also
+
+- [Audit Logging: Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
+- [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
