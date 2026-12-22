@@ -51,6 +51,7 @@ Mid-week checks should be fast and focused on **what changed since yesterday**:
 
 ## See Also
 
+- [On-Call Priorities: Out-of-Hours vs. Business Hours](./on_call_priorities.md)
 - [Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](./bounded_resource_alerts_and_comfort_noise.md)
 - [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)
 - [Getting Worst Over Time](../root_cause/getting_worst_over_time.md)
