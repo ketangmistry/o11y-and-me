@@ -76,5 +76,6 @@ Before accepting a new bounded-resource alert as a postmortem action item, ask:
 - [Non-On-Call Engineer Routine (Weekly & Daily)](./non_on_call_engineer_routine.md)
 - [On-Call Priorities: Out-of-Hours vs. Business Hours](./on_call_priorities.md)
 - [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)
+- [Monitor Threshold Types](../monitors/threshold_types.md)
 - [Audit Logging: Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
 - [Google SRE: Practical Alerting](https://sre.google/sre-book/practical-alerting/)
