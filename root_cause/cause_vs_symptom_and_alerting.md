@@ -70,3 +70,4 @@ Monitoring alone cannot save a system wired to amplify slowdowns. In [Getting Wo
 - [Extrapolation](../terms/extrapolation.md)
 - [Emergent Behavior](../terms/emergent_behavior.md)
 - [Emergent Behavior Taxonomy](../emergent_behavior_taxonomy/README.md)
+- [Load-Induced Failures, Queues, and Resilience](../distributed_failure_modes/load_induced_failures_and_resilience.md)
