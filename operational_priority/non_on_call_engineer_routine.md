@@ -57,3 +57,4 @@ Mid-week checks should be fast and focused on **what changed since yesterday**:
 - [Getting Worst Over Time](../root_cause/getting_worst_over_time.md)
 - [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
 - [Audit Logging: Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
+- [Load-Induced Failures, Queues, and Resilience](../distributed_failure_modes/load_induced_failures_and_resilience.md)
