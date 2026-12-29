@@ -67,6 +67,7 @@ Monitoring alone cannot save a system wired to amplify slowdowns. In [Getting Wo
 ## See Also
 
 - [Getting Worst Over Time](./getting_worst_over_time.md)
+- [Monitor Threshold Types](../monitors/threshold_types.md)
 - [Extrapolation](../terms/extrapolation.md)
 - [Emergent Behavior](../terms/emergent_behavior.md)
 - [Emergent Behavior Taxonomy](../emergent_behavior_taxonomy/README.md)
