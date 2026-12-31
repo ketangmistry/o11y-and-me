@@ -6,3 +6,4 @@ Notes on the relationship between business code and observability code—why tra
 
 - [Critique of Traditional Coupled Observability](./critique_of_traditional_coupled_observability.md)
 - [Patterns for Business-Aligned Telemetry](./patterns_for_business_aligned_telemetry.md)
+- [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](./business_truth_vs_diagnostic_telemetry.md)

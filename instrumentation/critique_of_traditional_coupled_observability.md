@@ -81,6 +81,7 @@ Request-scoped traces and point-in-time metrics map cleanly onto synchronous req
 ## See Also
 
 - [Patterns for Business-Aligned Telemetry](./patterns_for_business_aligned_telemetry.md)
+- [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](./business_truth_vs_diagnostic_telemetry.md)
 - [Observability & Me](../README.md) — *"Telemetry (logs, traces, metrics) is observational and best-effort."*
 - [Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
 - [Heisenbugs and the Observer Effect](../distributed_failure_modes/heisenbugs_and_observer_effect.md)

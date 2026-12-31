@@ -79,3 +79,4 @@ Solving non-atomic dual writes requires changing **where the audit record lives*
 ## See Also
 
 - [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
+- [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](../instrumentation/business_truth_vs_diagnostic_telemetry.md)

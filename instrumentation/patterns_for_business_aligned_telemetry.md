@@ -82,6 +82,7 @@ To stop observability code from silently drifting as business rules evolve:
 ## See Also
 
 - [Critique of Traditional Coupled Observability](./critique_of_traditional_coupled_observability.md)
+- [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](./business_truth_vs_diagnostic_telemetry.md)
 - [Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
 - [Heisenbugs and the Observer Effect](../distributed_failure_modes/heisenbugs_and_observer_effect.md)
 - [Instrumentation](../terms/instrumentation.md)
