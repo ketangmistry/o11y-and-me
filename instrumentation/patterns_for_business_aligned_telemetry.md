@@ -81,6 +81,7 @@ To stop observability code from silently drifting as business rules evolve:
 
 ## See Also
 
+- [Canonical Log Lines and Wide Events](../events/canonical_log_lines_and_wide_events.md)
 - [Critique of Traditional Coupled Observability](./critique_of_traditional_coupled_observability.md)
 - [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](./business_truth_vs_diagnostic_telemetry.md)
 - [Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
