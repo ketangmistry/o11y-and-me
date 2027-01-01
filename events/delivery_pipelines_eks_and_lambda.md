@@ -105,3 +105,4 @@ Routing both EKS and Lambda through one [OpenTelemetry Collector Gateway](https:
 - [Wide Event Implementation and Lifecycle](./implementation_and_lifecycle.md)
 - [Wide Event Pitfalls, Edge Cases, and Trade-Offs](./pitfalls_and_tradeoffs.md)
 - [Patterns for Business-Aligned Telemetry](../instrumentation/patterns_for_business_aligned_telemetry.md)
+- [Sampling Strategies and Context Propagation](../sampling/strategies_and_context_propagation.md)
