@@ -150,7 +150,7 @@ Because every burn-rate monitor feeds on `e = bad_events / valid_events`, a flaw
 - **Small `N`:** `1` error out of `5` requests in a `5m` window is a `20%` error rate (`200×` burn on a `99.9%` SLO)—guard with minimum-volume composite rules, time-based SLIs, or synthetic traffic.
 
 ### 7. Calculating Error Rates from Sampled Telemetry
-- Computing SLO error rates from **tail-sampled traces or wide events** (e.g., keeping `100%` of errors and `5%` of successes) without weighting by `sample_rate` inflates the measured error rate by **`20×`**.
+- Computing SLO error rates from **tail-sampled traces or wide events** (e.g., keeping `100%` of errors and `5%` of successes) without weighting by `sample_rate` inflates the measured error rate by **`20×`** (see [`sample_rate` Math and Statistical Pitfalls](../sampling/sample_rate_math_and_statistical_pitfalls.md)).
 - **Rule:** Always derive SLI numerator and denominator counters **before** sampling drops routine happy-path events (see [Wide Event Implementation and Lifecycle](../events/implementation_and_lifecycle.md)).
 
 ---
@@ -163,5 +163,6 @@ Because every burn-rate monitor feeds on `e = bad_events / valid_events`, a flaw
 - [Non-On-Call Engineer Routine (Weekly & Daily)](../operational_priority/non_on_call_engineer_routine.md)
 - [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](../instrumentation/business_truth_vs_diagnostic_telemetry.md)
 - [Wide Event Implementation and Lifecycle](../events/implementation_and_lifecycle.md)
+- [Why We Sample and the Sampling Litmus Test](../sampling/why_we_sample_and_the_sampling_litmus_test.md)
 - [Google SRE Workbook: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)
 - [Google SRE: Practical Alerting](https://sre.google/sre-book/practical-alerting/)

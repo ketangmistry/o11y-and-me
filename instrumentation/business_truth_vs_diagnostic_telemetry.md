@@ -88,6 +88,7 @@ When an Infrastructure-branded SRE team is expected to monitor and guarantee bus
 - [Critique of Traditional Coupled Observability](./critique_of_traditional_coupled_observability.md)
 - [Patterns for Business-Aligned Telemetry](./patterns_for_business_aligned_telemetry.md)
 - [Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
+- [Why We Sample and the Sampling Litmus Test](../sampling/why_we_sample_and_the_sampling_litmus_test.md)
 - [Cause vs. Symptom and Alerting](../root_cause/cause_vs_symptom_and_alerting.md)
 - [Static Analysis & AI Audits vs. Runtime Observability](../distributed_failure_modes/static_analysis_vs_runtime_observability.md)
 - [Observability & Me](../README.md)
