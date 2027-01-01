@@ -12,7 +12,7 @@ A short, disciplined check-in by engineers who are **not** on call keeps the tea
 
 Monday is for stepping back to catch slow-moving trends and carry-over from the weekend before committing to the week's work:
 
-1. **Review SLOs & Error Budget Burn:** Check weekly availability and latency budgets. Look for slow upward drift in p95/p99 latency or resource saturation that static alerts may have missed (see [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)).
+1. **Review SLOs & Error Budget Burn:** Check weekly availability and latency budgets—including any slow-burn ticket alerts (`1×`–`3×`) that accumulated over the weekend—and look for slow upward drift in p95/p99 latency or resource saturation that static alerts may have missed (see [SLO Burn-Rate Monitors](../monitors/slo_burn_rate_monitors.md) and [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)).
 2. **Read the On-Call Handover / Weekend Summary:** Note any pages, manual mitigations, or recurring noisy alerts from the past week so genuine reliability work gets prioritized alongside feature work.
 3. **Triage the Error Tracking Inbox (New & Regressed Issues):** Review newly introduced or regressed error groups from the past 7 days rather than scanning raw log streams. Decide what needs a fix this week, what needs better grouping, and what is expected noise.
 4. **Verify Weekend Batch Jobs & Maintenance Pipelines:** Confirm that weekend scheduled jobs, data pipelines, and reconciliation tasks actually ran and finished cleanly—and check dead-letter queues (DLQs) for silent buildup.
@@ -54,6 +54,7 @@ Mid-week checks should be fast and focused on **what changed since yesterday**:
 - [On-Call Priorities: Out-of-Hours vs. Business Hours](./on_call_priorities.md)
 - [Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](./bounded_resource_alerts_and_comfort_noise.md)
 - [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)
+- [SLO Burn-Rate Monitors](../monitors/slo_burn_rate_monitors.md)
 - [Getting Worst Over Time](../root_cause/getting_worst_over_time.md)
 - [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
 - [Audit Logging: Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)

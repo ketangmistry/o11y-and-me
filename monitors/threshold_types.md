@@ -17,6 +17,7 @@ Different failure modes call for different threshold mechanisms. Choosing the wr
 
 ## See Also
 
+- [SLO Burn-Rate Monitors](./slo_burn_rate_monitors.md)
 - [Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](../operational_priority/bounded_resource_alerts_and_comfort_noise.md)
 - [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)
 - [On-Call Priorities: Out-of-Hours vs. Business Hours](../operational_priority/on_call_priorities.md)
