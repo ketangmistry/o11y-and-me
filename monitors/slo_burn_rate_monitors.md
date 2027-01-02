@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 9: Monitors, Thresholds, and SLO Burn Rates](./README.md) › Section 9.2*
+
 # SLO Burn-Rate Monitors
 
 Traditional monitors typically derive thresholds by eyeballing historical volume graphs—*"we normally see ~5 errors/min, so let's page at > 20/min."* **SLO burn-rate monitors** break that habit by shifting from fragile historical counts to **scale-invariant proportions** and **budget-consumption multipliers**.
@@ -166,3 +168,7 @@ Because every burn-rate monitor feeds on `e = bad_events / valid_events`, a flaw
 - [Why We Sample and the Sampling Litmus Test](../sampling/why_we_sample_and_the_sampling_litmus_test.md)
 - [Google SRE Workbook: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)
 - [Google SRE: Practical Alerting](https://sre.google/sre-book/practical-alerting/)
+
+---
+
+← **Previous:** [9.1 Monitor Threshold Types](./threshold_types.md) | [Chapter 9](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 10: Operational Priority and On-Call Practice](../operational_priority/README.md) →

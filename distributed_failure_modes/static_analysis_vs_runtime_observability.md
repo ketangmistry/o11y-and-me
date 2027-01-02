@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 1: Distributed Failure Modes](./README.md) › Section 1.1*
+
 # Static Analysis & AI Audits vs. Runtime Observability
 
 AI code reviewers and static analysis tools are genuinely useful for auditing source code against reliability best practices—flagging missing timeouts, unbounded queues, missing idempotency checks, or inconsistent lock ordering before code ever reaches production.
@@ -34,3 +36,7 @@ Use AI code reviews and static analysis as a **strong first line of defense** to
 - [Emergent Behavior](../terms/emergent_behavior.md)
 - [Observability](../terms/observability.md)
 - [Systems](../terms/systems.md)
+
+---
+
+← **Previous:** [Chapter 1: Distributed Failure Modes](./README.md) | [Chapter 1](./README.md) | [Table of Contents](../README.md) | **Next:** [1.2 Load-Induced Failures, Queues, and Resilience](./load_induced_failures_and_resilience.md) →

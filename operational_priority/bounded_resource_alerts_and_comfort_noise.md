@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 10: Operational Priority and On-Call Practice](./README.md) › Section 10.2*
+
 # Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise
 
 ## The Postmortem Shortcut
@@ -79,3 +81,7 @@ Before accepting a new bounded-resource alert as a postmortem action item, ask:
 - [Monitor Threshold Types](../monitors/threshold_types.md)
 - [Audit Logging: Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
 - [Google SRE: Practical Alerting](https://sre.google/sre-book/practical-alerting/)
+
+---
+
+← **Previous:** [10.1 On-Call Priorities: Out-of-Hours vs. Business Hours](./on_call_priorities.md) | [Chapter 10](./README.md) | [Table of Contents](../README.md) | **Next:** [10.3 Non-On-Call Engineer Routine (Weekly & Daily)](./non_on_call_engineer_routine.md) →

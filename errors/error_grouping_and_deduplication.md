@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 8: Error Grouping and Deduplication](./README.md) › Section 8.1*
+
 # Error Grouping and Deduplication
 
 ## The Problem
@@ -71,3 +73,7 @@ Because of this risk, **where** grouping happens matters as much as **how** it h
 - [Logs](../terms/logs.md)
 - [Context](../terms/context.md)
 - [Span](../terms/span.md)
+
+---
+
+← **Previous:** [Chapter 8: Error Grouping and Deduplication](./README.md) | [Chapter 8](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 9: Monitors, Thresholds, and SLO Burn Rates](../monitors/README.md) →

@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 7: Telemetry Sampling](./README.md) › Section 7.1*
+
 # Why We Sample and the Sampling Litmus Test
 
 ## Is Sampling All About Cost Savings?
@@ -82,3 +84,7 @@ Once **Lane 1** is evicted to proper durable systems (see [Business Truth vs. Di
 - [Wide Event Pitfalls, Edge Cases, and Trade-Offs](../events/pitfalls_and_tradeoffs.md)
 - [Heisenbugs and the Observer Effect](../distributed_failure_modes/heisenbugs_and_observer_effect.md)
 - [Critique of Traditional Coupled Observability](../instrumentation/critique_of_traditional_coupled_observability.md)
+
+---
+
+← **Previous:** [Chapter 7: Telemetry Sampling](./README.md) | [Chapter 7](./README.md) | [Table of Contents](../README.md) | **Next:** [7.2 Sampling Strategies and Context Propagation](./strategies_and_context_propagation.md) →

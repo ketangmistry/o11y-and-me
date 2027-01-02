@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 5: Canonical Log Lines and Wide Events](./README.md) › Section 5.1*
+
 # Canonical Log Lines and Wide Events
 
 Traditional application logging emits many small, scattered log lines as a request moves through code. **Canonical log lines** and **wide events** flip that model: accumulate all relevant technical and domain context throughout a unit of work, and emit **one rich, structured event once at completion**.
@@ -101,3 +103,7 @@ A clean wide event groups its attributes into **five deliberate categories** (al
 - [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](../instrumentation/business_truth_vs_diagnostic_telemetry.md)
 - [Logs](../terms/logs.md)
 - [Context](../terms/context.md)
+
+---
+
+← **Previous:** [Chapter 5: Canonical Log Lines and Wide Events](./README.md) | [Chapter 5](./README.md) | [Table of Contents](../README.md) | **Next:** [5.2 Wide Event Implementation and Lifecycle](./implementation_and_lifecycle.md) →

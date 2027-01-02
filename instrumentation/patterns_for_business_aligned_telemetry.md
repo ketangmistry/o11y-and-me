@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 4: Instrumentation and Business Outcomes](./README.md) › Section 4.2*
+
 # Patterns for Business-Aligned Telemetry
 
 When staying within an observability-backed architecture, the core remedy to the issues in [Critique of Traditional Coupled Observability](./critique_of_traditional_coupled_observability.md) is to stop asking telemetry to *guess* business outcomes from scattered technical side-effects. Instead, separate **infrastructure execution mechanics** from **explicit domain outcomes**, and emit fewer, richer signals at clean boundaries.
@@ -88,3 +90,7 @@ To stop observability code from silently drifting as business rules evolve:
 - [Heisenbugs and the Observer Effect](../distributed_failure_modes/heisenbugs_and_observer_effect.md)
 - [Instrumentation](../terms/instrumentation.md)
 - [Observability](../terms/observability.md)
+
+---
+
+← **Previous:** [4.1 Critique of Traditional Coupled Observability](./critique_of_traditional_coupled_observability.md) | [Chapter 4](./README.md) | [Table of Contents](../README.md) | **Next:** [4.3 Business Truth vs. Diagnostic Telemetry (and Who Owns What)](./business_truth_vs_diagnostic_telemetry.md) →

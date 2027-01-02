@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 5: Canonical Log Lines and Wide Events](./README.md) › Section 5.2*
+
 # Wide Event Implementation and Lifecycle
 
 The value of [Canonical Log Lines and Wide Events](./canonical_log_lines_and_wide_events.md) depends on keeping instrumentation out of business code. In practice, that is achieved by binding an **event accumulator** to the request or job lifecycle and emitting it **once** at the boundary.
@@ -281,3 +283,7 @@ SPAN_PROCESSOR WideEventBridge:
 - [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](../instrumentation/business_truth_vs_diagnostic_telemetry.md)
 - [Instrumentation](../terms/instrumentation.md)
 - [Context](../terms/context.md)
+
+---
+
+← **Previous:** [5.1 Canonical Log Lines and Wide Events](./canonical_log_lines_and_wide_events.md) | [Chapter 5](./README.md) | [Table of Contents](../README.md) | **Next:** [5.3 Wide Event Pitfalls, Edge Cases, and Trade-Offs](./pitfalls_and_tradeoffs.md) →

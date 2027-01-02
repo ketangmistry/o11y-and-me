@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 5: Canonical Log Lines and Wide Events](./README.md) › Section 5.3*
+
 # Wide Event Pitfalls, Edge Cases, and Trade-Offs
 
 [Canonical Log Lines and Wide Events](./canonical_log_lines_and_wide_events.md) solve many of the problems of scattered logging, but they are not a silver bullet. Knowing where the pattern breaks down—and how to mitigate each edge case—prevents teams from trading one class of observability pain for another.
@@ -101,3 +103,7 @@ Summary rollups on a wide event—such as `db.query_count: 14, db.duration_ms: 9
 - [Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
 - [Monitor Threshold Types](../monitors/threshold_types.md)
 - [Load-Induced Failures, Queues, and Resilience](../distributed_failure_modes/load_induced_failures_and_resilience.md)
+
+---
+
+← **Previous:** [5.2 Wide Event Implementation and Lifecycle](./implementation_and_lifecycle.md) | [Chapter 5](./README.md) | [Table of Contents](../README.md) | **Next:** [5.4 Delivery Pipelines: Amazon EKS and AWS Lambda](./delivery_pipelines_eks_and_lambda.md) →

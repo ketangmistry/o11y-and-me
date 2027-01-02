@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 10: Operational Priority and On-Call Practice](./README.md) › Section 10.3*
+
 # Non-On-Call Engineer Routine (Weekly & Daily)
 
 ## Why Operational Priority Still Matters Off-Call
@@ -59,3 +61,7 @@ Mid-week checks should be fast and focused on **what changed since yesterday**:
 - [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
 - [Audit Logging: Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
 - [Load-Induced Failures, Queues, and Resilience](../distributed_failure_modes/load_induced_failures_and_resilience.md)
+
+---
+
+← **Previous:** [10.2 Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](./bounded_resource_alerts_and_comfort_noise.md) | [Chapter 10](./README.md) | [Table of Contents](../README.md) | **Next:** [Appendix A: Glossary of Terms & References](../terms/README.md) →

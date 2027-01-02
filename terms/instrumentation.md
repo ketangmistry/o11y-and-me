@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Appendix A: Glossary of Terms](./README.md)*
+
 # Instrumentation
 
 ## Types
@@ -13,3 +15,7 @@ Explicitly add/reference agents in your program command line.
 ### Zero-touch
 
 The adding/referring of agents is handled by an operator which could be an opt-out but most likely an opt-in through an (Kubernetes) annotation.
+
+---
+
+← **Previous:** [Fan-out](./fan-out.md) | [Glossary Index](./README.md) | [Table of Contents](../README.md) | **Next:** [Logs](./logs.md) →

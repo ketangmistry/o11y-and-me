@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 7: Telemetry Sampling](./README.md) › Section 7.2*
+
 # Sampling Strategies and Context Propagation
 
 In a distributed system, **sampling strategy** (*when* you decide to keep or drop telemetry) and **context propagation** (*how* that decision or trace identity travels across services and collectors) are two halves of the same design. Choose one without thinking through the other, and you either drop the exact failures you need or pay to store broken, half-missing traces.
@@ -130,3 +132,7 @@ Observability Vendor / Backend
 - [OpenTelemetry: Tracing SDK Specification (Sampling)](https://opentelemetry.io/docs/specs/otel/trace/sdk/#sampling)
 - [W3C Trace Context](https://www.w3.org/TR/trace-context/)
 - [AWS X-Ray: Configuring Sampling Rules](https://docs.aws.amazon.com/xray/latest/devguide/xray-console-sampling.html)
+
+---
+
+← **Previous:** [7.1 Why We Sample and the Sampling Litmus Test](./why_we_sample_and_the_sampling_litmus_test.md) | [Chapter 7](./README.md) | [Table of Contents](../README.md) | **Next:** [7.3 `sample_rate` Math and Statistical Pitfalls](./sample_rate_math_and_statistical_pitfalls.md) →

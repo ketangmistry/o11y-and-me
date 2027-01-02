@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 5: Canonical Log Lines and Wide Events](./README.md) › Section 5.4*
+
 # Delivery Pipelines: Amazon EKS and AWS Lambda
 
 Once an application emits a [Canonical Log Line / Wide Event](./canonical_log_lines_and_wide_events.md), the Infrastructure/Platform layer is responsible for moving it reliably from compute to an observability backend. **Amazon EKS** and **AWS Lambda** use different collection mechanisms, but both can converge onto a single **Central OpenTelemetry Collector Gateway** in front of a third-party vendor.
@@ -106,3 +108,7 @@ Routing both EKS and Lambda through one [OpenTelemetry Collector Gateway](https:
 - [Wide Event Pitfalls, Edge Cases, and Trade-Offs](./pitfalls_and_tradeoffs.md)
 - [Patterns for Business-Aligned Telemetry](../instrumentation/patterns_for_business_aligned_telemetry.md)
 - [Sampling Strategies and Context Propagation](../sampling/strategies_and_context_propagation.md)
+
+---
+
+← **Previous:** [5.3 Wide Event Pitfalls, Edge Cases, and Trade-Offs](./pitfalls_and_tradeoffs.md) | [Chapter 5](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 6: Audit Logging and Proof of Work](../audit_logging/README.md) →

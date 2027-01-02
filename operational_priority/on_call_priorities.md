@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 10: Operational Priority and On-Call Practice](./README.md) › Section 10.1*
+
 # On-Call Priorities: Out-of-Hours vs. Business Hours
 
 Being on call is not one uniform mode of work. What an engineer should do first—and where they should stop—depends heavily on **when** the alert arrives. Treating a 3 AM page like a 11 AM investigation burns people out and often makes incidents worse.
@@ -112,3 +114,7 @@ Healthy on-call is a team responsibility, not an individual endurance test (see 
 - [Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](./bounded_resource_alerts_and_comfort_noise.md)
 - [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)
 - [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
+
+---
+
+← **Previous:** [Chapter 10: Operational Priority and On-Call Practice](./README.md) | [Chapter 10](./README.md) | [Table of Contents](../README.md) | **Next:** [10.2 Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](./bounded_resource_alerts_and_comfort_noise.md) →

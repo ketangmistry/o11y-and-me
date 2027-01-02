@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Appendix A: Glossary of Terms](./README.md)*
+
 # Pillar
 
 Each **pillar** of Observability comprises of:
@@ -19,3 +21,7 @@ The mechanism of moving **Telemetry** from the system to a remote system.
 ## 4. Analysis
 
 Hopefully come to a conclusion on why a system behaving like soe, or open the door for further analysis.
+
+---
+
+← **Previous:** [Observability](./observability.md) | [Glossary Index](./README.md) | [Table of Contents](../README.md) | **Next:** [Signals](./signals.md) →
