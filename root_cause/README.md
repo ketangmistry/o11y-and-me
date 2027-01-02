@@ -11,4 +11,4 @@ Notes on failure chains, the distinction between causes and symptoms, and how to
 
 ---
 
-← **Previous:** [2.2 Unwanted Synchronization](../emergent_behavior_taxonomy/unwanted_synchronization.md) | [Table of Contents](../README.md) | **Next:** [3.1 Getting Worst Over Time](./getting_worst_over_time.md) →
+← **Previous:** [2.10 Gray Failures](../emergent_behavior_taxonomy/gray_failures.md) | [Table of Contents](../README.md) | **Next:** [3.1 Getting Worst Over Time](./getting_worst_over_time.md) →

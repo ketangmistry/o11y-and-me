@@ -29,6 +29,14 @@ My deep and personal relationship ;-) with Observability (o11y).
 - **[Chapter 2: Emergent Behavior Taxonomy](./emergent_behavior_taxonomy/README.md)**
   - [2.1 Thrashing](./emergent_behavior_taxonomy/thrashing.md)
   - [2.2 Unwanted Synchronization](./emergent_behavior_taxonomy/unwanted_synchronization.md)
+  - [2.3 Metastable Failures](./emergent_behavior_taxonomy/metastable_failures.md)
+  - [2.4 Retry Storms](./emergent_behavior_taxonomy/retry_storms.md)
+  - [2.5 Thundering Herd & Cache Stampede](./emergent_behavior_taxonomy/thundering_herd_and_cache_stampede.md)
+  - [2.6 Control-Loop Oscillation (Flapping)](./emergent_behavior_taxonomy/control_loop_oscillation.md)
+  - [2.7 Cascading Node Death Spirals](./emergent_behavior_taxonomy/cascading_node_death_spirals.md)
+  - [2.8 Livelock](./emergent_behavior_taxonomy/livelock.md)
+  - [2.9 Fast-Failure Blackholing](./emergent_behavior_taxonomy/fast_failure_blackholing.md)
+  - [2.10 Gray Failures](./emergent_behavior_taxonomy/gray_failures.md)
 - **[Chapter 3: Root Cause, Failure Chains, and Symptoms](./root_cause/README.md)**
   - [3.1 Getting Worst Over Time](./root_cause/getting_worst_over_time.md)
   - [3.2 Cause vs. Symptom and Alerting Options](./root_cause/cause_vs_symptom_and_alerting.md)
