@@ -114,6 +114,8 @@ Healthy on-call is a team responsibility, not an individual endurance test (see 
 - [Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](./bounded_resource_alerts_and_comfort_noise.md)
 - [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)
 - [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
+- [The Physiology of 3:00 AM](../the_3am_page/physiology_of_3am.md)
+- [Escalation, Handoff, and Post-Page Recovery](../the_3am_page/escalation_handoff_and_recovery.md)
 
 ---
 
