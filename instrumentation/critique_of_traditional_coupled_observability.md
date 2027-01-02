@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 4: Instrumentation and Business Outcomes](./README.md) › Section 4.1*
+
 # Critique of Traditional Coupled Observability
 
 In the traditional observability approach, observability code runs alongside business code to emit metrics, logs, and traces. Business code holds its own domain perspective of success and failure; observability code attempts to mirror that outcome in telemetry—and typically generates large volumes of data in the process.
@@ -87,3 +89,7 @@ Request-scoped traces and point-in-time metrics map cleanly onto synchronous req
 - [Heisenbugs and the Observer Effect](../distributed_failure_modes/heisenbugs_and_observer_effect.md)
 - [Instrumentation](../terms/instrumentation.md)
 - [Observability](../terms/observability.md)
+
+---
+
+← **Previous:** [Chapter 4: Instrumentation and Business Outcomes](./README.md) | [Chapter 4](./README.md) | [Table of Contents](../README.md) | **Next:** [4.2 Patterns for Business-Aligned Telemetry](./patterns_for_business_aligned_telemetry.md) →

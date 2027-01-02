@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 3: Root Cause, Failure Chains, and Symptoms](./README.md) › Section 3.2*
+
 # Cause vs. Symptom and Alerting Options
 
 ## Cause vs. Symptom
@@ -73,3 +75,7 @@ Monitoring alone cannot save a system wired to amplify slowdowns. In [Getting Wo
 - [Emergent Behavior](../terms/emergent_behavior.md)
 - [Emergent Behavior Taxonomy](../emergent_behavior_taxonomy/README.md)
 - [Load-Induced Failures, Queues, and Resilience](../distributed_failure_modes/load_induced_failures_and_resilience.md)
+
+---
+
+← **Previous:** [3.1 Getting Worst Over Time](./getting_worst_over_time.md) | [Chapter 3](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 4: Instrumentation and Business Outcomes](../instrumentation/README.md) →

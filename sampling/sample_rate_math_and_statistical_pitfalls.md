@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 7: Telemetry Sampling](./README.md) › Section 7.3*
+
 # `sample_rate` Math and Statistical Pitfalls
 
 Once you sample telemetry—especially with **tail-based** or **dynamic** sampling where different requests are kept at different rates—the stored dataset is no longer a literal count of production traffic. Understanding `sample_rate` weighting (and where weighting breaks down) prevents misleading dashboards and false incident conclusions.
@@ -93,3 +95,7 @@ For **weighted percentiles** (`p50`, `p95`, `p99`), each retained event contribu
 - [SLO Burn-Rate Monitors](../monitors/slo_burn_rate_monitors.md)
 - [Wide Event Implementation and Lifecycle](../events/implementation_and_lifecycle.md)
 - [OpenTelemetry: Sampling](https://opentelemetry.io/docs/concepts/sampling/)
+
+---
+
+← **Previous:** [7.2 Sampling Strategies and Context Propagation](./strategies_and_context_propagation.md) | [Chapter 7](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 8: Error Grouping and Deduplication](../errors/README.md) →

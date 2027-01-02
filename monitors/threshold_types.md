@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 9: Monitors, Thresholds, and SLO Burn Rates](./README.md) › Section 9.1*
+
 # Monitor Threshold Types
 
 Different failure modes call for different threshold mechanisms. Choosing the wrong threshold type—or routing it to the wrong channel—creates either alert fatigue or silent blind spots.
@@ -23,3 +25,7 @@ Different failure modes call for different threshold mechanisms. Choosing the wr
 - [On-Call Priorities: Out-of-Hours vs. Business Hours](../operational_priority/on_call_priorities.md)
 - [Extrapolation](../terms/extrapolation.md)
 - [Google SRE: Practical Alerting](https://sre.google/sre-book/practical-alerting/)
+
+---
+
+← **Previous:** [Chapter 9: Monitors, Thresholds, and SLO Burn Rates](./README.md) | [Chapter 9](./README.md) | [Table of Contents](../README.md) | **Next:** [9.2 SLO Burn-Rate Monitors](./slo_burn_rate_monitors.md) →

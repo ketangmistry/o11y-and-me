@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 1: Distributed Failure Modes](./README.md) › Section 1.2*
+
 # Load-Induced Failures, Queues, and Resilience
 
 Large-scale distributed systems rarely fail immediately on deployment. Latent concurrency and capacity bugs often sit dormant for months under routine traffic before triggering a sharp outage once load crosses a tipping point.
@@ -78,3 +80,7 @@ Because networks drop packets, dependencies stall, and traffic spikes unpredicta
 - [Thrashing](../emergent_behavior_taxonomy/thrashing.md)
 - [Unwanted Synchronization](../emergent_behavior_taxonomy/unwanted_synchronization.md)
 - [Emergent Behavior](../terms/emergent_behavior.md)
+
+---
+
+← **Previous:** [1.1 Static Analysis & AI Audits vs. Runtime Observability](./static_analysis_vs_runtime_observability.md) | [Chapter 1](./README.md) | [Table of Contents](../README.md) | **Next:** [1.3 Heisenbugs and the Observer Effect](./heisenbugs_and_observer_effect.md) →

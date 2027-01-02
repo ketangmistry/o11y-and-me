@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 3: Root Cause, Failure Chains, and Symptoms](./README.md) › Section 3.1*
+
 # Getting Worst Over Time
 
 ## Root Cause Examples
@@ -12,3 +14,7 @@
 ## See Also
 
 - [Cause vs. Symptom and Alerting Options](./cause_vs_symptom_and_alerting.md)
+
+---
+
+← **Previous:** [Chapter 3: Root Cause, Failure Chains, and Symptoms](./README.md) | [Chapter 3](./README.md) | [Table of Contents](../README.md) | **Next:** [3.2 Cause vs. Symptom and Alerting Options](./cause_vs_symptom_and_alerting.md) →

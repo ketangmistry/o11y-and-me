@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 4: Instrumentation and Business Outcomes](./README.md) › Section 4.3*
+
 # Business Truth vs. Diagnostic Telemetry (and Who Owns What)
 
 [Patterns for Business-Aligned Telemetry](./patterns_for_business_aligned_telemetry.md) improves how observability pipelines capture business context. This note asks the deeper architectural—and organizational—question:
@@ -92,3 +94,7 @@ When an Infrastructure-branded SRE team is expected to monitor and guarantee bus
 - [Cause vs. Symptom and Alerting](../root_cause/cause_vs_symptom_and_alerting.md)
 - [Static Analysis & AI Audits vs. Runtime Observability](../distributed_failure_modes/static_analysis_vs_runtime_observability.md)
 - [Observability & Me](../README.md)
+
+---
+
+← **Previous:** [4.2 Patterns for Business-Aligned Telemetry](./patterns_for_business_aligned_telemetry.md) | [Chapter 4](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 5: Canonical Log Lines and Wide Events](../events/README.md) →

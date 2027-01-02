@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 1: Distributed Failure Modes](./README.md) › Section 1.3*
+
 # Heisenbugs and the Observer Effect
 
 A **Heisenbug** is a bug that disappears or changes behavior the moment you try to observe, log, or debug it—named after the popular framing of the Heisenberg uncertainty principle (observing a system perturbs it).
@@ -42,3 +44,7 @@ Because interactive step-through debugging and verbose synchronous logging pertu
 - [Observability](../terms/observability.md)
 - [Emergent Behavior](../terms/emergent_behavior.md)
 - [Computerphile: Why Distributed Systems Crash Under Load](https://www.youtube.com/watch?v=ePvpdsQUFqQ)
+
+---
+
+← **Previous:** [1.2 Load-Induced Failures, Queues, and Resilience](./load_induced_failures_and_resilience.md) | [Chapter 1](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 2: Emergent Behavior Taxonomy](../emergent_behavior_taxonomy/README.md) →

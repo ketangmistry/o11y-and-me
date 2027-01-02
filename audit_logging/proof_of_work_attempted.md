@@ -1,3 +1,5 @@
+*[Observability & Me](../README.md) › [Chapter 6: Audit Logging and Proof of Work](./README.md) › Section 6.1*
+
 # Audit Logging: Proof of Work Attempted
 
 ## What It Is
@@ -80,3 +82,7 @@ Solving non-atomic dual writes requires changing **where the audit record lives*
 
 - [Error Grouping and Deduplication](../errors/error_grouping_and_deduplication.md)
 - [Business Truth vs. Diagnostic Telemetry (and Who Owns What)](../instrumentation/business_truth_vs_diagnostic_telemetry.md)
+
+---
+
+← **Previous:** [Chapter 6: Audit Logging and Proof of Work](./README.md) | [Chapter 6](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 7: Telemetry Sampling](../sampling/README.md) →
