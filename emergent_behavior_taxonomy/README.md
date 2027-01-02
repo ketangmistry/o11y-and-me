@@ -8,6 +8,14 @@ Notes on recurring classes of unwanted emergent behavior in complex, interconnec
 
 - [2.1 Thrashing](./thrashing.md)
 - [2.2 Unwanted Synchronization](./unwanted_synchronization.md)
+- [2.3 Metastable Failures](./metastable_failures.md)
+- [2.4 Retry Storms](./retry_storms.md)
+- [2.5 Thundering Herd & Cache Stampede](./thundering_herd_and_cache_stampede.md)
+- [2.6 Control-Loop Oscillation (Flapping)](./control_loop_oscillation.md)
+- [2.7 Cascading Node Death Spirals](./cascading_node_death_spirals.md)
+- [2.8 Livelock](./livelock.md)
+- [2.9 Fast-Failure Blackholing](./fast_failure_blackholing.md)
+- [2.10 Gray Failures](./gray_failures.md)
 
 ## References
 

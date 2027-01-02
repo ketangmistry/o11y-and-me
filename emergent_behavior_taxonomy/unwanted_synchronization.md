@@ -6,4 +6,4 @@ Where systems are designed to receive events at different times which are proces
 
 ---
 
-← **Previous:** [2.1 Thrashing](./thrashing.md) | [Chapter 2](./README.md) | [Table of Contents](../README.md) | **Next:** [Chapter 3: Root Cause, Failure Chains, and Symptoms](../root_cause/README.md) →
+← **Previous:** [2.1 Thrashing](./thrashing.md) | [Chapter 2](./README.md) | [Table of Contents](../README.md) | **Next:** [2.3 Metastable Failures](./metastable_failures.md) →
