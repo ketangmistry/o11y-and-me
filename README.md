@@ -73,6 +73,11 @@ My deep and personal relationship ;-) with Observability (o11y).
   - [10.1 On-Call Priorities: Out-of-Hours vs. Business Hours](./operational_priority/on_call_priorities.md)
   - [10.2 Bounded Resource Alerts: The "90% Full" Trap & Comfort Noise](./operational_priority/bounded_resource_alerts_and_comfort_noise.md)
   - [10.3 Non-On-Call Engineer Routine (Weekly & Daily)](./operational_priority/non_on_call_engineer_routine.md)
+- **[Chapter 11: The 3 AM Page](./the_3am_page/README.md)**
+  - [11.1 The Physiology of 3:00 AM](./the_3am_page/physiology_of_3am.md)
+  - [11.2 Designing Alerts for the 3 AM Brain](./the_3am_page/designing_alerts_for_3am.md)
+  - [11.3 Designing Dashboards and Runbooks for 3 AM](./the_3am_page/dashboards_and_runbooks_for_3am.md)
+  - [11.4 Escalation, Handoff, and Post-Page Recovery](./the_3am_page/escalation_handoff_and_recovery.md)
 
 ### Appendix
 

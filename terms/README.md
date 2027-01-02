@@ -30,4 +30,4 @@ Core observability terminology referenced throughout the chapters, along with fo
 
 ---
 
-← **Previous:** [10.3 Non-On-Call Engineer Routine (Weekly & Daily)](../operational_priority/non_on_call_engineer_routine.md) | [Table of Contents](../README.md) | **Next:** [Context](./context.md) →
+← **Previous:** [11.4 Escalation, Handoff, and Post-Page Recovery](../the_3am_page/escalation_handoff_and_recovery.md) | [Table of Contents](../README.md) | **Next:** [Context](./context.md) →

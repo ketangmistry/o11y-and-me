@@ -79,6 +79,7 @@ Before accepting a new bounded-resource alert as a postmortem action item, ask:
 - [On-Call Priorities: Out-of-Hours vs. Business Hours](./on_call_priorities.md)
 - [Cause vs. Symptom and Alerting Options](../root_cause/cause_vs_symptom_and_alerting.md)
 - [Monitor Threshold Types](../monitors/threshold_types.md)
+- [Designing Alerts for the 3 AM Brain](../the_3am_page/designing_alerts_for_3am.md)
 - [Audit Logging: Proof of Work Attempted](../audit_logging/proof_of_work_attempted.md)
 - [Google SRE: Practical Alerting](https://sre.google/sre-book/practical-alerting/)
 
